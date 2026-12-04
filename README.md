@@ -18,7 +18,17 @@ Etapa 1: `app.js` contém dados sintéticos locais inspirados no formato Plaid, 
 O prompt proposto está em `PROMPT-LOVABLE.md`. O protótipo deste repositório foi implementado diretamente em HTML/CSS/JS, não exportado pelo Lovable. Caso utilize Lovable, envie o prompt no modo chat, revise o resultado e exporte para GitHub. Registre aqui os ajustes efetivamente feitos.
 
 ## Publicação
-Crie um repositório público `smartbank-ai-mcp`, envie os arquivos e ative GitHub Pages em Settings > Pages > Deploy from a branch > main > /(root). Alternativamente publique pelo Lovable. Adicione a URL real do aplicativo aqui após publicar. Não há URL publicada ainda.
+Crie um repositório público `smartbank-ai-mcp`, envie os arquivos e ative GitHub Pages em Settings > Pages > Deploy from a branch > main > /(root). Alternativamente publique pelo Lovable. 
 
 ## Evidências
 Adicione prints reais das consultas MCP e da conversa no aplicativo após realizar os testes. Não inclua tokens, chaves ou senhas.
+
+## Aplicação publicada
+
+O SmartBank AI está disponível publicamente através do GitHub Pages.
+
+🔗 [Acessar SmartBank AI](https://wagnxfps.github.io/smartbank-ai-mcp/)
+
+A aplicação utiliza dados bancários fictícios e possui funcionalidades demonstrativas de consulta de saldos, transações, análise de gastos e conversão de moedas.
+
+A integração real com MCP, Pluggy e Plaid permanece como evolução futura do projeto.
