@@ -32,3 +32,6 @@ O SmartBank AI está disponível publicamente através do GitHub Pages.
 A aplicação utiliza dados bancários fictícios e possui funcionalidades demonstrativas de consulta de saldos, transações, análise de gastos e conversão de moedas.
 
 A integração real com MCP, Pluggy e Plaid permanece como evolução futura do projeto.
+## Demonstração do aplicativo
+
+![SmartBank AI em funcionamento](Captura%20de%20tela%202026-12-04%20203311.png)
